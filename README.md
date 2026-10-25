@@ -1,4 +1,4 @@
-# Nixi RAG — Clinical RAG on German gynecology guidelines (Option B)
+# Clinical RAG on German gynecology guidelines
 
 Local retrieval + generation over AWMF/DGGG guideline PDFs. Answers in German with citations, and **refuses** when the retrieved context does not support an answer. Everything runs on-premise via [Ollama](https://ollama.com) (no hosted LLM/embedding APIs).
 
